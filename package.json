@@ -1,0 +1,7 @@
+{
+  "name": "rigbazaar-india-pc-builder",
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
